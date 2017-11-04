@@ -23,6 +23,8 @@ See [https://ionicframework.com/docs/cli/generate/](https://ionicframework.com/d
 
 See [http://ionicframework.com/docs/v1/guide/publishing.html](http://ionicframework.com/docs/v1/guide/publishing.html)
 
+Another link [https://ionicframework.com/docs/intro/deploying/](https://ionicframework.com/docs/intro/deploying/)
+
 At the project folder
 
 `ionic cordova build --release android`
